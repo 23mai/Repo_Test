@@ -1,3 +1,4 @@
+namespace MVSLuis.Models
 namespace MVC_AppDevAct.Models
 {
     public class ErrorViewModel
