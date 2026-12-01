@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="MVSLuis/MVSLuis.csproj" />
+  <Project Path="MVC_AppDevAct/MVC_AppDevAct.csproj" />
 </Solution>

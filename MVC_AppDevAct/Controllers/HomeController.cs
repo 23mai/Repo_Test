@@ -3,6 +3,11 @@ using Microsoft.AspNetCore.Mvc;
 using MVSLuis.Models;
 
 namespace MVSLuis.Controllers
+using Microsoft.AspNetCore.Mvc;
+using MVC_AppDevAct.Models;
+using System.Diagnostics;
+
+namespace MVC_AppDevAct.Controllers
 {
     public class HomeController : Controller
     {
@@ -12,11 +17,13 @@ namespace MVSLuis.Controllers
         }
 
         public IActionResult Luis()
+        public IActionResult Privacy()
         {
             return View();
         }
 
         public IActionResult Privacy()
+        public IActionResult Cuevas()
         {
             return View();
         }
