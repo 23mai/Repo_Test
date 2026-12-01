@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using StudentProfile_Cuevas.Models;
+using MVC_AppDevAct.Models;
 using System.Diagnostics;
 
-namespace StudentProfile_Cuevas.Controllers
+namespace MVC_AppDevAct.Controllers
 {
     public class HomeController : Controller
     {

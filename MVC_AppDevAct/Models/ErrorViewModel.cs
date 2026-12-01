@@ -1,4 +1,4 @@
-namespace StudentProfile_Cuevas.Models
+namespace MVC_AppDevAct.Models
 {
     public class ErrorViewModel
     {
